@@ -60,7 +60,7 @@ X_test_scaled = scaler.transform(X_test)
 
 print("Normalização concluída.")
 
-print("\n[5] Balanceamento dos dados utilizando SMOTE...")
+print("\n[5] Balanceamento dos dados")
 
 print("\nDistribuição ANTES do balanceamento:")
 print(y_train.value_counts().sort_index())
@@ -163,7 +163,6 @@ for nome, metricas in resultados.items():
         f"F1-Score: {metricas['f1']:.4f}"
     )
 
-# Seleciona o melhor modelo
 melhor_nome = max(resultados, key=lambda k: resultados[k]['acc'])
 
 melhor_acc = resultados[melhor_nome]['acc']
